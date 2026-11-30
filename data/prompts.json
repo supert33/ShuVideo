@@ -1,0 +1,753 @@
+[
+  {
+    "id": "mac-a1",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Collaboration",
+    "questions": [
+      "Describe a group setback, your contribution to moving forward, and what happened."
+    ],
+    "provenance": "adapted_sample",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "source_label": "McMaster practice question"
+  },
+  {
+    "id": "mac-a2",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Innovation",
+    "questions": [
+      "Describe testing a possible solution, why you chose that approach, and what you learned."
+    ],
+    "provenance": "adapted_sample",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "source_label": "McMaster practice question"
+  },
+  {
+    "id": "mac-a3",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Resilience",
+    "questions": [
+      "Reflect on a plan that failed, your response, and the lesson you took away."
+    ],
+    "provenance": "adapted_sample",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "source_label": "McMaster practice question"
+  },
+  {
+    "id": "mac-o0",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a time you took initiative to improve a community or activity. What did you do and learn?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "mac-o1",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about a disagreement in a team. How did you listen and help the team make progress?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "mac-o2",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a constraint that led you to try a different approach. How did you assess whether it worked?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-written"
+    ]
+  },
+  {
+    "id": "mac-o3",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about feedback that was difficult to hear. What did you do with it?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "mac-o4",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a responsibility you sustained over time. How did you balance it with other commitments?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-written"
+    ]
+  },
+  {
+    "id": "mac-o5",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about a time you made space for someone else’s perspective. What changed?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "waterloo-official",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "What experience(s), inside or outside the classroom, motivated you to apply to your chosen engineering program?"
+    ],
+    "provenance": "official_question",
+    "source_url": "https://uwaterloo.ca/engineering/future-students/applying/online-engineering-interview",
+    "source_label": "Waterloo Engineering published interview question"
+  },
+  {
+    "id": "waterloo-o0",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "What experience sparked your interest in your chosen engineering discipline, and how has it shaped your goals?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "waterloo-o1",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "Describe an activity or project that helped you understand why your chosen engineering program fits you."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "waterloo-o2",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "How have your experiences influenced the kind of problems you hope to work on as an engineer?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o0",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe an experience that influenced your interest in engineering. What did it teach you about yourself?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o1",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about a time your team had different ideas. How did you contribute to a decision?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o2",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a problem you approached in an unfamiliar way. What did you learn?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o3",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about an important commitment outside class and how it shaped you."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o4",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a time you had to adapt when a plan changed. What did you do?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-o5",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "What issue would you like to help address through engineering, and why does it matter to you?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-o0",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a challenge that required persistence. What did you do and what did you learn?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-video"
+    ]
+  },
+  {
+    "id": "queens-o1",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about a time you changed your approach after receiving feedback."
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-video"
+    ]
+  },
+  {
+    "id": "queens-o2",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe a decision you made while balancing competing responsibilities. What guided you?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-video"
+    ]
+  },
+  {
+    "id": "queens-o3",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Tell us about a time you helped a group navigate a difficult situation. What was your contribution?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-written"
+    ]
+  },
+  {
+    "id": "queens-o4",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Reflect on a moment when your assumptions were challenged. How did your perspective change?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-written"
+    ]
+  },
+  {
+    "id": "queens-o5",
+    "preset_ids": [
+      "queens-written",
+      "queens-video"
+    ],
+    "competency": "Reflection",
+    "questions": [
+      "Describe an experience that helped you grow in empathy or understanding of another person."
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "queens-written"
+    ]
+  },
+  {
+    "id": "casper-o0",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "How would you approach the teammate and the rest of the group?",
+      "If the teammate privately explains a family emergency, how would that affect your next steps?"
+    ],
+    "provenance": "original",
+    "scenario": "A teammate has missed several meetings and the deadline is close. The group is frustrated but does not know why."
+  },
+  {
+    "id": "casper-o1",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "What would you do first and why?",
+      "If the volunteer says sharing it was an accident, how would you respond?"
+    ],
+    "provenance": "original",
+    "scenario": "You notice a volunteer sharing a participant’s personal information in a public group chat."
+  },
+  {
+    "id": "casper-o2",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "How would you respond to your friend?",
+      "If they say they missed it because of a transportation problem, what would you do?"
+    ],
+    "provenance": "original",
+    "scenario": "A friend asks you to sign their name on attendance for a session they missed."
+  },
+  {
+    "id": "casper-o3",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "How would you handle the conversation?",
+      "If you discover the policy was displayed unclearly, what would change?"
+    ],
+    "provenance": "original",
+    "scenario": "A customer is upset because a posted policy prevents the outcome they expected."
+  },
+  {
+    "id": "casper-o4",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "How would you help the group decide?",
+      "If a deadline cannot be moved, how would you include affected people?"
+    ],
+    "provenance": "original",
+    "scenario": "Your group must choose between a fast solution and a slower option that includes more community input."
+  },
+  {
+    "id": "casper-o5",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "What would you do in the moment?",
+      "How would you follow up after the meeting?"
+    ],
+    "provenance": "original",
+    "scenario": "A peer is repeatedly interrupted during a meeting and has stopped contributing."
+  },
+  {
+    "id": "casper-o6",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "Describe the trade-off and how you made your decision.",
+      "If the outcome had been unsuccessful, what would you have learned?"
+    ],
+    "provenance": "original",
+    "scenario": "Think of a time you made a difficult trade-off to meet a goal."
+  },
+  {
+    "id": "casper-adapted",
+    "preset_ids": [
+      "casper-typed",
+      "casper-video"
+    ],
+    "competency": "Situational judgment",
+    "questions": [
+      "How should the group respond to the member’s absence? Explain.",
+      "How might earlier substantial contributions affect your approach?"
+    ],
+    "provenance": "adapted_sample",
+    "source_url": "https://acuityinsights.app/casper/",
+    "source_label": "Acuity Insights general Group Contribution sample",
+    "scenario": "A group member stops contributing to an assignment because of a medical condition. This paraphrases a public provider sample; watch the source video for its full context."
+  },
+  {
+    "id": "mac-official-resilience",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Resilience",
+    "questions": [
+      "Tell us about a situation where something didn’t go according to plan. How did you respond and what did you learn from it?"
+    ],
+    "provenance": "official_sample",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "source_label": "McMaster public resilience practice question"
+  },
+  {
+    "id": "mac-practice-11",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Engagement",
+    "questions": [
+      "Describe a responsibility you kept showing up for when progress was hard to see. What made it worthwhile, and how did you know your effort mattered?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "mac-practice-12",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Collaboration",
+    "questions": [
+      "Tell us about a time a teammate disagreed with your plan for a good reason. How did you respond, and what did the group decide?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "mac-practice-13",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Innovation and creativity",
+    "questions": [
+      "Describe a small change you tested to improve a routine or process. How did you decide if the change helped?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-written"
+    ]
+  },
+  {
+    "id": "mac-practice-14",
+    "preset_ids": [
+      "mac-video",
+      "mac-written"
+    ],
+    "competency": "Resilience",
+    "questions": [
+      "Tell us about a goal you had to approach differently after a setback. What did you change, and what would you carry into your next attempt?"
+    ],
+    "provenance": "original",
+    "draw_preset_ids": [
+      "mac-video"
+    ]
+  },
+  {
+    "id": "uoft-practice-06",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reasoning",
+    "questions": [
+      "Describe a decision you made with incomplete information. What did you know, and what made your choice reasonable at the time?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-practice-07",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Reasoning",
+    "questions": [
+      "Two classrooms at your school are regularly too warm in the afternoon, but the school can make just one small improvement first. What would you find out before choosing and how would you check whether it worked?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "uoft-practice-08",
+    "preset_ids": [
+      "uoft-video"
+    ],
+    "competency": "Communication",
+    "questions": [
+      "Tell us about a time you had to explain an idea to someone with a different level of experience. What did you change about your explanation, and how did you tell whether it helped?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "waterloo-practice-03",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "Describe an experience that changed what you thought engineers do. How did it influence the specific engineering discipline you want to study?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "waterloo-practice-04",
+    "preset_ids": [
+      "waterloo-video"
+    ],
+    "competency": "Motivation",
+    "questions": [
+      "Think of a problem you kept returning to even after the activity ended. What drew you to it, and how does that interest connect to your chosen engineering program?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-written-practice-06",
+    "preset_ids": [
+      "queens-written"
+    ],
+    "competency": "Perspective and contribution",
+    "questions": [
+      "Describe a time you realized your first impression of someone on a team was incomplete. What changed your understanding, and how did that change your contribution?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-written-practice-07",
+    "preset_ids": [
+      "queens-written"
+    ],
+    "competency": "Perspective and contribution",
+    "questions": [
+      "Tell us about a group decision where one person’s needs were easy to miss. What did you do with that perspective, and what would you do differently in a similar group?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-video-practice-06",
+    "preset_ids": [
+      "queens-video"
+    ],
+    "competency": "Adaptability",
+    "questions": [
+      "Tell us about a responsibility you struggled to meet when something unexpected happened. What did you do next, and how did the experience change your approach?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-video-practice-07",
+    "preset_ids": [
+      "queens-video"
+    ],
+    "competency": "Initiative",
+    "questions": [
+      "Describe a problem you could have left for someone else but chose to address. What did you try, and what did you learn about your approach?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "casper-practice-08",
+    "preset_ids": [
+      "casper-video",
+      "casper-typed"
+    ],
+    "competency": "Accessibility",
+    "questions": [
+      "How would you respond to the participant and what would you do before the session?",
+      "If the original room cannot be changed in time, how would that affect your plan?"
+    ],
+    "provenance": "original",
+    "scenario": "You help run a tutoring club. The only room a volunteer has booked for the final session is upstairs without an elevator. A participant emails you that they cannot reach it. The session starts tomorrow."
+  },
+  {
+    "id": "casper-practice-09",
+    "preset_ids": [
+      "casper-video",
+      "casper-typed"
+    ],
+    "competency": "Fairness and accountability",
+    "questions": [
+      "What would you do before sending the report and why?",
+      "How would your response change if your teammate had already submitted it?"
+    ],
+    "provenance": "original",
+    "scenario": "You are helping prepare a group report. A teammate has removed survey results that challenge the conclusion. They say the deadline is too close to rewrite the report."
+  },
+  {
+    "id": "casper-practice-10",
+    "preset_ids": [
+      "casper-video",
+      "casper-typed"
+    ],
+    "competency": "Respectful intervention",
+    "questions": [
+      "What would you say or do at the meeting?",
+      "If your teammate later says they were joking and no one seemed upset, how would you follow up?"
+    ],
+    "provenance": "original",
+    "scenario": "In a club meeting, a member repeatedly interrupts a new volunteer. Several people laugh, and the volunteer stops trying to speak. You are a fellow volunteer."
+  },
+  {
+    "id": "mac-written-01",
+    "preset_ids": [
+      "mac-written"
+    ],
+    "competency": "Engagement",
+    "questions": [
+      "Write about a commitment you chose to keep when your time became limited. Explain what you prioritized, what you changed, and how you judged whether the change was working."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "mac-written-02",
+    "preset_ids": [
+      "mac-written"
+    ],
+    "competency": "Collaboration",
+    "questions": [
+      "Describe a disagreement about how to divide work on a shared task. Explain the other person’s concern, what you contributed to the resolution, and how the agreement worked in practice."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "mac-written-03",
+    "preset_ids": [
+      "mac-written"
+    ],
+    "competency": "Innovation and creativity",
+    "questions": [
+      "Describe a routine that was not working well. Explain how you identified the main issue, what change you tested, and what the result led you to keep or revise."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "mac-written-04",
+    "preset_ids": [
+      "mac-written"
+    ],
+    "competency": "Resilience",
+    "questions": [
+      "Describe an effort that fell short of a goal you had set. What did you do once you knew it had fallen short, and what specific step would you take differently next time?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-written-08",
+    "preset_ids": [
+      "queens-written"
+    ],
+    "competency": "Perspective and contribution",
+    "questions": [
+      "Describe a time another person’s perspective changed your role in a shared task. What did you initially understand, what did their perspective reveal, and how did you act on it?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-written-09",
+    "preset_ids": [
+      "queens-written"
+    ],
+    "competency": "Ownership and reflection",
+    "questions": [
+      "Write about a decision you made that affected someone in a group. Explain your reasoning at the time, how you responded when you saw its effect, and what you learned about your role."
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-video-08",
+    "preset_ids": [
+      "queens-video"
+    ],
+    "competency": "Adaptability",
+    "questions": [
+      "Tell us about a challenge where what you tried first did not work. What did you do next, and what did the change teach you?"
+    ],
+    "provenance": "original"
+  },
+  {
+    "id": "queens-video-09",
+    "preset_ids": [
+      "queens-video"
+    ],
+    "competency": "Persistence",
+    "questions": [
+      "Describe a time you took responsibility for a difficult task you could have avoided. How did you follow through, and what did you learn about yourself?"
+    ],
+    "provenance": "original"
+  }
+]

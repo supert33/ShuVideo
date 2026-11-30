@@ -1,0 +1,11 @@
+# Review of the supplied specification
+
+- McMaster's October 2026 intake documentation gives seven minutes for one written response and 10 seconds preparation plus two minutes for each of three videos.
+- Waterloo publicly gives the actual engineering motivation question and 90-second limit. It does not give an exact public preparation clock. Our open review is a practice setting. Queen's publishes evaluation criteria, but says it draws questions at random and does not share them in advance.
+- U of T's current FAQ and supplemental application page confirm three timed videos. The question-by-question themes, prep timing, and 180-second slot are not confirmed there, so any such splits and clocks are practice choices.
+- Western confirms Casper is required for 2026–27. Its page gives a different overall duration from Acuity’s cycle-specific guide. The app uses Acuity’s published timings: an optional 30-second reflection, then either two sequential 60-second video answers or 210 seconds total for two typed answers. The app uses text scenarios. The official test also uses video scenarios.
+- Free quotas can change and cloud tiers cannot guarantee infinite or always-free use. No cloud integrations in the initial release. Keep unlimited offline timed practice and history, plus optional local Whisper and Ollama.
+- Speech recognition can skip or hallucinate fillers and punctuation. Report timestamp-dependent observations only when available, label them estimates, and avoid prescriptive pace or filler ranges. A last timestamp near the clock is a delivery cue, not proof a thought was cut off.
+- LLM output order, low temperature and a generated severity tag do not establish reliability. Verify evidence claims against the response, favor specific criterion feedback, use direct question coverage, and avoid numerical or automatic penalty scores. In a scenario with immediate danger, protective action can be appropriate before fact gathering.
+- No claim about universal platform rubrics or AI detection. Use the app for preparation and personal replay. Generated feedback gives rehearsal changes, not complete scripts.
+- Python standard-library HTTP replaces FastAPI so the core can run with the available offline runtime. Each drill covers one question or one Casper scenario.

@@ -1,0 +1,238 @@
+[
+  {
+    "id": "mac-video",
+    "school": "McMaster",
+    "program": "Engineering / iBioMed / Computer Science",
+    "label": "McMaster video",
+    "platform": "Kira Talent",
+    "modality": "video",
+    "prep_seconds": 10,
+    "answer_seconds": 120,
+    "word_limit": null,
+    "response_mode": "single",
+    "timing_status": "verified",
+    "notes": "Three video responses.",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "criteria": [
+      {
+        "label": "Engagement",
+        "guidance": "Identify a concrete commitment or initiative, the applicant’s own effort, and its meaning or effect when the question calls for it. Interest alone is insufficient."
+      },
+      {
+        "label": "Collaboration",
+        "guidance": "Show how the applicant listened, made room for another perspective, or contributed to a shared decision. Explain what their action did for the group when asked."
+      },
+      {
+        "label": "Innovation and creativity",
+        "guidance": "Identify the problem or constraint, what the applicant tried or changed, and why. Show what testing, comparison, or feedback revealed when asked."
+      },
+      {
+        "label": "Resilience",
+        "guidance": "Identify the setback or difficult feedback and how the applicant actually responded or adapted. A specific lesson must follow from the experience when asked."
+      }
+    ]
+  },
+  {
+    "id": "mac-written",
+    "school": "McMaster",
+    "program": "Engineering / iBioMed / Computer Science",
+    "label": "McMaster written",
+    "platform": "Kira Talent",
+    "modality": "written",
+    "prep_seconds": 0,
+    "answer_seconds": 420,
+    "word_limit": null,
+    "response_mode": "single",
+    "timing_status": "verified",
+    "notes": "Seven minutes includes reading and answering.",
+    "source_url": "https://www.eng.mcmaster.ca/supplementary-application/",
+    "criteria": [
+      {
+        "label": "Engagement",
+        "guidance": "Identify a concrete commitment or initiative, the applicant’s own effort, and its meaning or effect when the question calls for it. Interest alone is insufficient."
+      },
+      {
+        "label": "Collaboration",
+        "guidance": "Show how the applicant listened, made room for another perspective, or contributed to a shared decision. Explain what their action did for the group when asked."
+      },
+      {
+        "label": "Innovation and creativity",
+        "guidance": "Identify the problem or constraint, what the applicant tried or changed, and why. Show what testing, comparison, or feedback revealed when asked."
+      },
+      {
+        "label": "Resilience",
+        "guidance": "Identify the setback or difficult feedback and how the applicant actually responded or adapted. A specific lesson must follow from the experience when asked."
+      }
+    ]
+  },
+  {
+    "id": "uoft-video",
+    "school": "University of Toronto",
+    "program": "Engineering",
+    "label": "U of T video practice",
+    "platform": "Kira Talent",
+    "modality": "video",
+    "prep_seconds": 30,
+    "answer_seconds": 120,
+    "word_limit": null,
+    "response_mode": "single",
+    "timing_status": "practice",
+    "notes": "Three timed video questions are confirmed; drill timings are invented because the FAQ does not specify them. Follow your portal.",
+    "source_url": "https://discover.engineering.utoronto.ca/faqs/",
+    "criteria": [
+      {
+        "label": "Specific experience",
+        "guidance": "Ground the answer in the applicant’s own experience or, for a hypothetical question, a concrete issue or example relevant to their proposed direction."
+      },
+      {
+        "label": "Reasoning",
+        "guidance": "Explain why the choice made sense in the situation, or how evidence, constraints or trade-offs informed it. Show what the experience changed if the question asks."
+      },
+      {
+        "label": "Clear communication",
+        "guidance": "Communicate the main idea clearly and connect the example to the question. Explain a personal connection to engineering when the question asks for one."
+      }
+    ]
+  },
+  {
+    "id": "waterloo-video",
+    "school": "Waterloo",
+    "program": "Engineering (excluding Architecture)",
+    "label": "Waterloo interview",
+    "platform": "Kira Talent",
+    "modality": "video",
+    "prep_seconds": null,
+    "answer_seconds": 90,
+    "word_limit": null,
+    "response_mode": "single",
+    "timing_status": "verified",
+    "notes": "The 90-second answer limit is verified. The university does not specify preparation time; this app leaves preparation open until you start.",
+    "source_url": "https://uwaterloo.ca/engineering/future-students/applying/online-engineering-interview",
+    "criteria": [
+      {
+        "label": "Personal experience",
+        "guidance": "Identify a specific experience and the detail that shaped the applicant’s motivation. A list of activities or a claim of lifelong passion is insufficient."
+      },
+      {
+        "label": "Program connection",
+        "guidance": "Explain the causal link from the experience to the applicant’s chosen discipline or engineering goals. If asked about program fit, identify a specific reason for that fit. Prestige alone is insufficient."
+      }
+    ]
+  },
+  {
+    "id": "queens-written",
+    "school": "Queen’s",
+    "program": "On-campus Health Sciences",
+    "label": "Queen’s BHSc written",
+    "platform": "Kira Talent",
+    "modality": "written",
+    "prep_seconds": 0,
+    "answer_seconds": 600,
+    "word_limit": 335,
+    "response_mode": "single",
+    "timing_status": "verified",
+    "notes": "Written response comes first; reading is included.",
+    "source_url": "https://www.queensu.ca/admission/applying/supplementary-application-faq",
+    "criteria": [
+      {
+        "label": "Example and contribution",
+        "guidance": "Use a relevant, specific example. Show what the applicant chose or contributed and explain their impact on the people or group involved where applicable."
+      },
+      {
+        "label": "Perspectives",
+        "guidance": "Show what another person needed, believed or contributed, and how the applicant took that into account. For an individual example, address the perspective or assumption the question actually raises."
+      },
+      {
+        "label": "Reflection",
+        "guidance": "Identify a specific change in understanding, perspective, or future behavior that follows from the experience. Generic claims of growth are insufficient."
+      }
+    ]
+  },
+  {
+    "id": "queens-video",
+    "school": "Queen’s",
+    "program": "On-campus Health Sciences",
+    "label": "Queen’s BHSc video",
+    "platform": "Kira Talent",
+    "modality": "video",
+    "prep_seconds": 120,
+    "answer_seconds": 120,
+    "word_limit": null,
+    "response_mode": "single",
+    "timing_status": "verified",
+    "notes": "One video response follows the written response.",
+    "source_url": "https://www.queensu.ca/admission/applying/supplementary-application-faq",
+    "criteria": [
+      {
+        "label": "Challenge and action",
+        "guidance": "Make the challenge or tension clear. Identify the applicant’s own action and what it changed, or what it attempted to resolve."
+      },
+      {
+        "label": "Initiative and adaptability",
+        "guidance": "Show what the applicant initiated, adjusted, or persisted with and why that response fit the obstacle or trade-off."
+      },
+      {
+        "label": "Reflection",
+        "guidance": "Identify a specific change in understanding, perspective, or future behavior that follows from the experience. Generic claims of growth are insufficient."
+      }
+    ]
+  },
+  {
+    "id": "casper-typed",
+    "school": "Western",
+    "program": "Engineering / Casper",
+    "label": "Casper typed practice",
+    "platform": "Acuity Insights",
+    "modality": "written",
+    "prep_seconds": 30,
+    "answer_seconds": 210,
+    "word_limit": null,
+    "response_mode": "shared",
+    "timing_status": "verified",
+    "notes": "Two questions share 3.5 minutes. This text-scenario drill uses the provider’s optional 30-second reflection period; the actual test can also present video scenarios. Confirm your test format in your account.",
+    "source_url": "https://acuityinsights.app/casper/",
+    "criteria": [
+      {
+        "label": "Balanced judgment",
+        "guidance": "Identify the perspectives or competing needs that matter. Distinguish what is known from assumptions and consider information that would change the response."
+      },
+      {
+        "label": "Proportionate action",
+        "guidance": "State a feasible action or decision and explain why it fits the facts, role and risks. A concrete protective step can take priority when harm is imminent."
+      },
+      {
+        "label": "Follow-up",
+        "guidance": "Answer the new condition or follow-up directly. Explain what would change or stay and why. If asked about learning, connect it to the decision or outcome."
+      }
+    ]
+  },
+  {
+    "id": "casper-video",
+    "school": "Western",
+    "program": "Engineering / Casper",
+    "label": "Casper video practice",
+    "platform": "Acuity Insights",
+    "modality": "video",
+    "prep_seconds": 30,
+    "answer_seconds": 60,
+    "word_limit": null,
+    "response_mode": "sequential",
+    "timing_status": "verified",
+    "notes": "Two questions are shown one at a time, with one minute per response. This text-scenario drill uses the provider’s optional 30-second reflection period; the actual test can also present video scenarios. Confirm your test format in your account.",
+    "source_url": "https://acuityinsights.app/casper/",
+    "criteria": [
+      {
+        "label": "Balanced judgment",
+        "guidance": "Identify the perspectives or competing needs that matter. Distinguish what is known from assumptions and consider information that would change the response."
+      },
+      {
+        "label": "Proportionate action",
+        "guidance": "State a feasible action or decision and explain why it fits the facts, role and risks. A concrete protective step can take priority when harm is imminent."
+      },
+      {
+        "label": "Follow-up",
+        "guidance": "Answer the new condition or follow-up directly. Explain what would change or stay and why. If asked about learning, connect it to the decision or outcome."
+      }
+    ]
+  }
+]

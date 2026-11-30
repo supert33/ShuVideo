@@ -1,0 +1,116 @@
+"""Practice criteria authored against the wording of each bank question."""
+
+# Each entry contains the primary criterion, the explicit asks, and what supports a high mark.
+QUESTION_RUBRICS = {
+    'mac-a1': (('Contribution during a setback', ('Describe the group setback', 'Explain your contribution to moving forward', 'Say what happened'), 'Connect a specific action you took to how the group moved forward.'),),
+    'mac-a2': (('Testing a solution', ('Describe what you tested', 'Explain why you chose the approach', 'Explain what you learned'), 'Connect the choice of test to what it revealed about the solution.'),),
+    'mac-a3': (('Response to a failed plan', ('Describe the failed plan', 'Explain your response', 'Share the lesson'), 'Describe a concrete response and identify a lesson that follows from what happened.'),),
+    'mac-o0': (('Initiative', ('Describe the initiative', 'Explain what you did', 'Explain what you learned'), 'Show a concrete improvement you attempted and what the experience taught you.'),),
+    'mac-o1': (('Listening during disagreement', ('Describe the disagreement', 'Explain how you listened', 'Explain how you helped the team progress'), 'Show what you learned by listening and how it shaped your contribution.'),),
+    'mac-o2': (('Evaluating an adjustment', ('Describe the constraint and the approach you tried', 'Explain how you assessed whether it worked'), 'Identify a relevant way you checked the result against the constraint.'),),
+    'mac-o3': (('Acting on difficult feedback', ('Describe the feedback', 'Explain what you did with it'), 'Show how you processed the feedback and acted, tested it, or decided what to keep.'),),
+    'mac-o4': (('Sustaining a responsibility', ('Describe the ongoing responsibility', 'Explain how you balanced your commitments'), 'Explain a concrete way you kept the commitment manageable.'),),
+    'mac-o5': (('Making room for a perspective', ('Describe how you made room for another perspective', 'Explain what changed'), 'Connect what you did to a change in understanding, the process, or the outcome.'),),
+    'mac-official-resilience': (('Responding to a setback', ('Describe what went off plan', 'Explain how you responded', 'Explain what you learned'), 'Give a concrete response to the setback and a lesson that follows from it.'),),
+    'mac-practice-11': (('Sustained commitment', ('Describe the responsibility and how you kept at it', 'Explain what made it worthwhile to you', 'Explain how you knew your effort mattered'), 'Distinguish what kept you going from the sign that your effort mattered. Stalled progress sets the scene. A solo response is fully valid.'),),
+    'mac-practice-12': (('Responding to a teammate’s disagreement', ('Describe the disagreement and the teammate’s reason', 'Explain your response', 'State what the group decided'), 'Show how the teammate’s reason informed your response or the shared decision.'),),
+    'mac-practice-13': (('Evaluating a small experiment', ('Describe the change you tried', 'Explain how you decided if it helped'), 'Identify what you observed, compared, or measured to judge the change.'),),
+    'mac-practice-14': (('Adapting after a setback', ('Describe the setback and the goal', 'Explain what you changed', 'Explain what you would carry into your next attempt'), 'Link the adjustment and future approach to what happened.'),),
+    'mac-written-01': (('Maintaining a commitment under time pressure', ('Describe the commitment and competing demand', 'Explain what you prioritized and changed', 'Describe how you checked whether the change worked'), 'Connect the priorities, the concrete adjustment, and the evidence used to judge it.'),),
+    'mac-written-02': (('Resolving a disagreement over responsibilities', ('Describe the disagreement and the other person’s concern', 'Explain your contribution to the resolution', 'Explain how the agreement worked'), 'Show how the concern informed what you did and what happened when the agreement was used.'),),
+    'mac-written-03': (('Testing and revising a routine', ('Explain how you identified the issue', 'Describe the change you tested', 'Explain what the result led you to keep or revise'), 'Tie a specific observation to the change and the conclusion you drew.'),),
+    'mac-written-04': (('Responding to a shortfall', ('Describe the goal and what fell short', 'Explain what you did after recognizing the shortfall', 'Identify a concrete change for next time'), 'Connect a specific next step to what you noticed or did after the shortfall.'),),
+    'waterloo-official': (('Experience and program choice', ('Identify the experience or experiences that shaped your motivation', 'Connect them to your chosen engineering program'), 'Show why a concrete experience made the chosen discipline appealing to you.'),),
+    'waterloo-o0': (('Motivation and goals', ('Describe the experience that sparked your interest', 'Identify the engineering discipline', 'Explain how your goals changed or took shape'), 'Connect the experience to a goal that makes sense for your chosen discipline.'),),
+    'waterloo-o1': (('Experience and program fit', ('Describe an activity or project', 'Explain what it taught you about why your chosen program fits'), 'Connect a concrete part of the activity to a relevant feature of the discipline or program.'),),
+    'waterloo-o2': (('Engineering problems you want to work on', ('Describe the experiences that influenced you', 'Explain which kinds of engineering problems you want to work on and why'), 'Show how an experience shaped the problems you want to work on. Naming a degree or university is optional.'),),
+    'waterloo-practice-03': (('Changing view of engineering', ('Describe the experience that changed your view', 'Explain the change in your understanding', 'Connect the change to your chosen discipline'), 'Trace a clear line from the experience to the discipline you want to study.'),),
+    'waterloo-practice-04': (('Sustained interest and choice of program', ('Identify the problem you kept returning to', 'Explain what drew you to it', 'Connect that interest to your chosen program'), 'Connect a specific aspect of the problem to what interests you about studying the discipline.'),),
+    'uoft-o0': (('Engineering interest and self-understanding', ('Describe the experience and how it shaped your interest in engineering', 'Explain what it taught you about yourself'), 'Connect the experience to both your interest and a specific insight about yourself.'),),
+    'uoft-o1': (('Contribution to a decision', ('Describe the team’s different ideas', 'Explain how you contributed to a decision'), 'Make your contribution and its relevance to the decision clear.'),),
+    'uoft-o2': (('Unfamiliar approach and learning', ('Describe the problem and your unfamiliar approach', 'Explain what you learned'), 'Explain how the experience with the approach led to a specific insight.'),),
+    'uoft-o3': (('Impact of an outside commitment', ('Describe an important commitment outside class', 'Explain how it shaped you'), 'Connect a feature of the commitment to a change in your perspective, skills, or behavior.'),),
+    'uoft-o4': (('Adapting to a changed plan', ('Describe how the plan changed', 'Explain what you did'), 'Show a concrete action that responded to the change in plans.'),),
+    'uoft-o5': (('Issue and personal significance', ('Identify an issue you want to address through engineering', 'Explain why it matters to you'), 'Connect the issue to a specific personal reason. A past example or fully developed solution is optional.'),),
+    'uoft-practice-06': (('Reasoning under uncertainty', ('Describe the decision', 'Explain what you knew at the time', 'Explain why your choice was reasonable then'), 'Distinguish known facts from uncertainty and use the available evidence to justify the decision.'),),
+    'uoft-practice-07': (('Investigating and testing an improvement', ('Explain what you would learn before choosing', 'Explain how you would check whether an improvement worked'), 'Name useful observations or constraints and a realistic test. Choosing a specific intervention is optional.'),),
+    'uoft-practice-08': (('Adapting an explanation', ('Describe the idea and the difference in experience', 'Explain what you changed in the explanation', 'Explain how you checked whether it helped'), 'Connect the adjustment to the audience and describe a believable way you checked understanding.'),),
+    'queens-o0': (('Persistence through a challenge', ('Describe the challenge', 'Explain what you did', 'Explain what you learned'), 'Show how you kept working or adapted and what the experience taught you.'),),
+    'queens-o1': (('Adapting to feedback', ('Describe the feedback and its context', 'Explain how you changed your approach'), 'Connect a concrete change to the feedback you received.'),),
+    'queens-o2': (('Weighing responsibilities', ('Describe the decision and competing responsibilities', 'Explain what guided your decision'), 'Identify what you prioritized and explain why that trade-off made sense.'),),
+    'queens-o3': (('Contribution in a difficult group situation', ('Describe the group’s situation', 'Explain how you helped and what you contributed'), 'Make your specific actions and their relevance to the group’s difficulties clear.'),),
+    'queens-o4': (('Revising an assumption', ('Describe when your assumption was challenged', 'Explain how your perspective changed'), 'State the assumption, what challenged it, and the resulting change in understanding.'),),
+    'queens-o5': (('Growth in understanding someone else', ('Describe the experience', 'Explain how it changed your empathy or understanding'), 'Show what you understood differently about the other person after the experience.'),),
+    'queens-written-practice-06': (('Perspective and contribution', ('Describe the initial impression', 'Explain what changed your understanding', 'Explain how that changed your contribution'), 'Connect the new understanding to a concrete difference in what you did.'),),
+    'queens-written-practice-07': (('Including an overlooked perspective', ('Describe the group decision and the easily missed need', 'Explain what you did with that perspective', 'Explain what you would do differently next time'), 'Show how the overlooked need mattered and give a specific adjustment for next time.'),),
+    'queens-written-08': (('Revising your role after hearing another perspective', ('Describe what you initially understood', 'Explain what the other perspective revealed', 'Explain how you acted on it'), 'Demonstrate a concrete shift in understanding and its effect on your contribution to the shared task.'),),
+    'queens-written-09': (('Taking ownership of a group decision', ('Describe the decision and why you made it', 'Explain how it affected someone in the group and how you responded', 'Explain what you learned about your role'), 'Connect the effect on the other person to a concrete response and a specific insight about your role.'),),
+    'queens-video-practice-06': (('Adaptability under pressure', ('Describe the responsibility and unexpected obstacle', 'Explain what you did next', 'Explain how it changed your approach'), 'Show how your response fit the obstacle and identify a specific change for the future.'),),
+    'queens-video-practice-07': (('Initiative and learning', ('Describe the problem you chose to address', 'Explain what you tried', 'Explain what you learned about your approach'), 'Describe a concrete action you initiated and a lesson tied to what happened.'),),
+    'queens-video-08': (('Adapting after an unsuccessful attempt', ('Describe the challenge and what did not work', 'Explain what you tried next', 'Explain what the change taught you'), 'Show how the second approach addressed the original obstacle and what you learned from trying it.'),),
+    'queens-video-09': (('Taking on a difficult responsibility', ('Describe the difficult task you took responsibility for', 'Explain how you followed through', 'Explain what you learned about yourself'), 'Describe a concrete way you sustained the effort and an insight grounded in what you did.'),),
+    'casper-o0': (
+        ('Approaching the teammate and group', ('Explain how you would approach the teammate', 'Explain how you would approach the rest of the group'), 'Balance privacy with the deadline and give a feasible approach to each conversation.'),
+        ('Responding to the family emergency', ('Explain how the family emergency would affect your next steps'), 'Explain a justified adjustment or continuity that accounts for the new information and respects privacy.'),
+    ),
+    'casper-o1': (
+        ('First response to a privacy breach', ('State what you would do first', 'Explain why'), 'Address the immediate privacy exposure using a proportionate action for your role.'),
+        ('Responding to an accidental disclosure', ('Explain how you would respond to the volunteer’s explanation'), 'Account for intent while handling the remaining privacy risk.'),
+    ),
+    'casper-o2': (
+        ('Responding to an attendance request', ('Explain what you would say or do in response to your friend'), 'Address the request honestly and explain a respectful, practical response.'),
+        ('Responding to a transportation barrier', ('Explain what you would do with the new information about transportation'), 'Acknowledge the barrier and consider realistic support while respecting attendance rules.'),
+    ),
+    'casper-o3': (
+        ('Handling the customer conversation', ('Explain how you would handle the conversation'), 'Acknowledge the customer’s concern and propose an action that fits your role and the available facts.'),
+        ('Accounting for unclear policy', ('Explain what would change after learning the policy was displayed unclearly'), 'Connect the new information to a fair response. A justified decision to keep part of the original plan can count.'),
+    ),
+    'casper-o4': (
+        ('Making a group decision', ('Explain how you would help the group decide'), 'Address the speed and consultation trade-off and describe a feasible decision process.'),
+        ('Including affected people on a fixed deadline', ('Explain how you would include affected people if the deadline cannot move'), 'Propose a realistic way to incorporate input within the time available.'),
+    ),
+    'casper-o5': (
+        ('Intervening during interruptions', ('Explain what you would do in the moment'), 'Offer a realistic intervention that makes space for the peer without assuming their preferences.'),
+        ('Following up after the meeting', ('Explain how you would follow up after the meeting'), 'Describe a respectful follow-up that considers what the peer wants or needs.'),
+    ),
+    'casper-o6': (
+        ('Decision and trade-off', ('Describe the trade-off', 'Explain how you made the decision'), 'Identify what you had to weigh and how those considerations informed your actual choice.'),
+        ('Learning from a different outcome', ('Explain what you would learn if the outcome had been unsuccessful'), 'Connect a specific counterfactual lesson to the original decision or trade-off. A new action plan is optional.'),
+    ),
+    'casper-adapted': (
+        ('Responding to a group member’s absence', ('Explain how the group should respond', 'Explain why'), 'Respect privacy and acknowledge the member’s situation while making a workable plan for the assignment.'),
+        ('Recognizing earlier contributions', ('Explain how the member’s earlier substantial contributions affect your approach'), 'Explain a justified change or continuity and account for the member’s contribution fairly.'),
+    ),
+    'casper-practice-08': (
+        ('Responding to an access barrier', ('Explain what you would say to the participant', 'Explain what you would do before the session'), 'Address the access barrier promptly and account for the participant’s preferences.'),
+        ('Providing access when the room is fixed', ('Explain how keeping the original room would affect your plan'), 'Offer a workable alternative that preserves access as far as possible under the time constraint.'),
+    ),
+    'casper-practice-09': (
+        ('Report integrity before submission', ('Explain what you would do before sending the report', 'Explain why'), 'Address the missing evidence and deadline with a feasible way to keep the report accurate.'),
+        ('Correcting a submitted report', ('Explain how submission changes your response'), 'Consider a realistic correction path and the responsibilities created by submission.'),
+    ),
+    'casper-practice-10': (
+        ('Intervening at the meeting', ('Explain what you would say or do at the meeting'), 'Describe a proportionate way to create space for the new volunteer.'),
+        ('Following up after the joking explanation', ('Explain how you would follow up given the teammate’s explanation'), 'Distinguish intent from impact and explain a respectful response to uncertainty.'),
+    ),
+}
+
+TEAM_CONTEXT = frozenset({
+    ('mac-a1', 1), ('mac-o1', 1), ('mac-practice-12', 1), ('mac-written-02', 1),
+    ('uoft-o1', 1), ('queens-o3', 1), ('queens-written-practice-06', 1),
+    ('queens-written-practice-07', 1), ('queens-written-08', 1), ('queens-written-09', 1),
+    ('casper-o0', 1), ('casper-o0', 2),
+    ('casper-o4', 1), ('casper-o4', 2), ('casper-adapted', 1), ('casper-adapted', 2),
+    ('casper-practice-09', 1), ('casper-practice-09', 2), ('casper-practice-10', 2),
+})
+
+SCHOOL_GUIDANCE = {
+    'mac-video': 'McMaster asks applicants to use concrete experiences and explain their actions or learning. Apply the competency reflected in this question.',
+    'mac-written': 'McMaster asks for one concise, thoughtful short answer and publishes no word limit. Apply the competency reflected in this question.',
+    'uoft-video': 'U of T Engineering emphasizes reasoning and communication in the Personal Profile. Use the kind of evidence the particular question requests.',
+    'waterloo-video': 'Waterloo values authentic experience, motivation and reflection on engineering direction. Apply program fit when the specific question asks for it.',
+    'queens-written': 'Queen’s Health Sciences written criteria emphasize specific examples, ownership, perspective and meaningful reflection. Use the aspects present in the question.',
+    'queens-video': 'Queen’s Health Sciences video criteria emphasize how applicants respond to challenges, exercise initiative, adapt and learn. Use the aspects present in the question.',
+    'casper-video': 'Acuity evaluates the substance, judgment and communication of each answer independently. Weigh perspectives and ethical trade-offs only where relevant.',
+    'casper-typed': 'Acuity evaluates each answer independently. Bullets and understandable fragments are acceptable. Spelling and grammar errors do not affect the score.',
+}
